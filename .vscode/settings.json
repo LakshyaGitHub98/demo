@@ -1,0 +1,7 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "Form/lib/json-20240303 (1).jar",
+        "c:\\Users\\laktr\\Downloads\\json-20240303 (1).jar"
+    ]
+}
